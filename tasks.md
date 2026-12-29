@@ -222,6 +222,9 @@ ASCII TCP handshake:
 
 ## Cleanup
 
+Task 3 already deleted the three test routes, and Task 4 deleted the `pod-route`
+network namespace. Stop the disposable container to remove everything inside it:
+
 ```bash
 exit
 docker stop iprouting       # --rm removes the container and everything inside it
